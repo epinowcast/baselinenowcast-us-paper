@@ -38,5 +38,9 @@ make_state_nowcast_comp_fig(
 patchwork fig
 }
 \description{
-Make state nowcast comparison figure
+The nowcast panel (with the optional masking strip) and the WIS bar
+charts are combined as two blocks, each with its own legends: the model,
+prediction interval and observed data legends sit below the nowcasts
+(between the nowcasts and the masking strip, if included) and the WIS
+components legend sits below the bar charts.
 }
