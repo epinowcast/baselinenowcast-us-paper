@@ -358,8 +358,8 @@ utils::globalVariables(c(
   "masking", # <get_plot_masking_timeline>
   "rule", # <get_plot_masking_timeline>
   "name", # <get_bar_chart_scores>
-  "model", # <get_bar_chart_scores>
   "value", # <get_bar_chart_scores>
+  "model", # <get_bar_chart_scores>
   "nowcast_date", # <get_plot_wis_by_horizon>
   "reference_date", # <get_plot_wis_by_horizon>
   "name", # <get_plot_wis_by_horizon>

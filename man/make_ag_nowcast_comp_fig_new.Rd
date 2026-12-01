@@ -11,7 +11,7 @@ make_ag_nowcast_comp_fig_new(
   bar_chart_scores2,
   bar_chart_scores3,
   bar_chart_scores4,
-  legend = "right",
+  legend = "bottom",
   fig_file_name = NULL,
   fig_file_dir = file.path("output", "figs")
 )
@@ -21,15 +21,16 @@ make_ag_nowcast_comp_fig_new(
 
 \item{nowcasts_vs_data2}{plot B}
 
-\item{bar_chart_scores1}{plot E}
+\item{bar_chart_scores1}{plot C}
 
-\item{bar_chart_scores2}{plot F}
+\item{bar_chart_scores2}{plot D}
 
-\item{bar_chart_scores3}{plot G}
+\item{bar_chart_scores3}{plot E}
 
-\item{bar_chart_scores4}{plot H}
+\item{bar_chart_scores4}{plot F}
 
-\item{legend}{Character string indicating position of legend}
+\item{legend}{Character string indicating position of the nowcast legends.
+Default is "bottom".}
 
 \item{fig_file_name}{name of figure}
 
@@ -39,5 +40,8 @@ make_ag_nowcast_comp_fig_new(
 patchwork fig
 }
 \description{
-Make age group nowcast comparison figure
+The two nowcast panels and the WIS bar charts are combined as two blocks,
+each with its own legends: the model, prediction interval and observed
+data legends sit with the nowcasts and the WIS components legend sits
+below the bar charts.
 }
