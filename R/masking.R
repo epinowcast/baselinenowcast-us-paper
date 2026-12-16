@@ -204,10 +204,10 @@ add_masking_status <- function(pct_data_clean,
                                n_weeks_off = 2) {
   masking_data <- pct_data_clean |>
     mutate(
-      # Nowcast: on when the point estimate is above the threshold, off when
-      # the upper bound of the 95% interval is below it
+      # Nowcast: on when the upper bound of the 95% interval is above the
+      # threshold, off when it has been below it for n_weeks_off weeks
       masking_nowcast = get_masking_status(
-        on_value = nowcast_pct,
+        on_value = nowcast_upper_pct,
         off_value = nowcast_upper_pct,
         threshold = threshold,
         n_weeks_off = n_weeks_off
@@ -215,7 +215,7 @@ add_masking_status <- function(pct_data_clean,
       # baselinenowcast (when available): same rule as the DPH nowcast
       masking_bnc = if ("bnc_pct" %in% names(pct_data_clean)) {
         get_masking_status(
-          on_value = bnc_pct,
+          on_value = bnc_upper_pct,
           off_value = bnc_upper_pct,
           threshold = threshold,
           n_weeks_off = n_weeks_off
